@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Online | Inicio</title>
+    <meta
+      name="description"
+      content="Tienda online de moda masculina: camisetas, sudaderas, chaquetas y más."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__content">
+        <a class="brand" href="index.html" id="brandName">CAMBIA_AQUI_NOMBRE_TIENDA</a>
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="index.html" class="is-active">Inicio</a>
+          <a href="productos.html">Productos</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <button id="openCartBtn" class="cart-btn" aria-label="Abrir carrito">🛒 <span id="cartCount">0</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero__text">
+          <p class="eyebrow">Nueva colección</p>
+          <h1>Moda masculina para tu día a día</h1>
+          <p>
+            Diseños actuales, tejidos cómodos y envío rápido. Prepara tu estilo con camisetas,
+            sudaderas y básicos premium.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="productos.html">Ver productos</a>
+            <a class="btn btn--ghost" href="contacto.html">Hablar con nosotros</a>
+          </div>
+        </div>
+        <img
+          id="heroImage"
+          class="hero__image"
+          src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80"
+          alt="Modelo con camiseta urbana"
+        />
+      </section>
+
+      <section class="container section">
+        <div class="section__header">
+          <h2>Categorías destacadas</h2>
+          <p>Encuentra rápido lo que buscas.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="productos.html?categoria=camisetas">
+            <img src="https://images.unsplash.com/photo-1527719327859-c6ce80353573?auto=format&fit=crop&w=800&q=80" alt="Camisetas" />
+            <span>Camisetas</span>
+          </a>
+          <a class="category-card" href="productos.html?categoria=sudaderas">
+            <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=800&q=80" alt="Sudaderas" />
+            <span>Sudaderas</span>
+          </a>
+          <a class="category-card" href="productos.html?categoria=chaquetas">
+            <img src="https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?auto=format&fit=crop&w=800&q=80" alt="Chaquetas" />
+            <span>Chaquetas</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="section__header">
+          <h2>Más vendidos</h2>
+          <p>Productos top de esta semana.</p>
+        </div>
+        <div id="featuredProducts" class="product-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-label="Carrito de compra" aria-hidden="true">
+      <div class="cart-drawer__header">
+        <h2>Tu carrito</h2>
+        <button id="closeCartBtn" aria-label="Cerrar carrito">✕</button>
+      </div>
+      <ul id="cartItems" class="cart-list"></ul>
+      <p id="cartTotal" class="cart-total">Total: 0,00 €</p>
+      <button class="btn btn--primary btn--full">Finalizar compra</button>
+    </aside>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>© <span id="year"></span> <span id="footerStoreName">CAMBIA_AQUI_NOMBRE_TIENDA</span>. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

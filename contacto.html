@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Online | Contacto</title>
+    <meta name="description" content="Contacto y soporte de la tienda online." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__content">
+        <a class="brand" href="index.html" id="brandName">CAMBIA_AQUI_NOMBRE_TIENDA</a>
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="productos.html">Productos</a>
+          <a href="contacto.html" class="is-active">Contacto</a>
+        </nav>
+        <button id="openCartBtn" class="cart-btn" aria-label="Abrir carrito">🛒 <span id="cartCount">0</span></button>
+      </div>
+    </header>
+
+    <main class="container section section--narrow">
+      <div class="section__header">
+        <h1>Contacto</h1>
+        <p>¿Dudas con tallas, envíos o devoluciones? Escríbenos.</p>
+      </div>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <label>
+          Nombre
+          <input type="text" name="name" required minlength="2" />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Mensaje
+          <textarea name="message" rows="5" required minlength="10"></textarea>
+        </label>
+        <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-extra">
+        <h2>Información de la tienda</h2>
+        <p><strong>Dirección:</strong> CAMBIA_AQUI_DIRECCION_TIENDA</p>
+        <p><strong>Teléfono:</strong> CAMBIA_AQUI_TELEFONO_TIENDA</p>
+        <p><strong>Email:</strong> CAMBIA_AQUI_EMAIL_TIENDA</p>
+      </div>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-label="Carrito de compra" aria-hidden="true">
+      <div class="cart-drawer__header">
+        <h2>Tu carrito</h2>
+        <button id="closeCartBtn" aria-label="Cerrar carrito">✕</button>
+      </div>
+      <ul id="cartItems" class="cart-list"></ul>
+      <p id="cartTotal" class="cart-total">Total: 0,00 €</p>
+      <button class="btn btn--primary btn--full">Finalizar compra</button>
+    </aside>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>© <span id="year"></span> <span id="footerStoreName">CAMBIA_AQUI_NOMBRE_TIENDA</span>. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
